@@ -86,4 +86,4 @@ clusters.
 ## Files
 - `DataAnalytics_L1_Task2_CustomerSegmentation.ipynb`: full analysis
 - `customer_segments.csv`: each customer with RFM values and segment
-- `screenshots/`: key charts
+
